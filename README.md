@@ -25,12 +25,12 @@ Unlike manual string manipulation, this script uses the standard `xml.etree.Elem
 
 ### 1\. File Setup
 
-1.  Save the Python code as a file named `xml_splitter.py`.
+1.  Save the Python code as a file named `split.py`.
 
 2.  Ensure your input file (`delforoutput.xml`) is correctly referenced in the `input_file` variable's path:
 
     ```python
-    input_file = "Documents/delforoutput.xml"
+    input_file = "/Documents/delforoutput.xml"
     ```
 
     *(Note: This path is relative to where you execute the script.)*
@@ -40,7 +40,7 @@ Unlike manual string manipulation, this script uses the standard `xml.etree.Elem
 Run the script from your terminal:
 
 ```bash
-python3 xml_splitter.py
+python3 split.py
 ```
 
 ### 3\. Output
