@@ -1,4 +1,4 @@
-# XML Schedule Splitter (Python)
+# XML(DELFOR) Splitter (Python)
 
 This Python script efficiently parses a single, potentially large, DELFOR (Delivery Forecast) XML file and splits it into multiple distinct XML files based on the unique **Schedule Number (`SCHEDULE_NO`)** found in the article lines.
 
