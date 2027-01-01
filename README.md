@@ -1,5 +1,7 @@
 # XML(DELFOR) Splitter (Python)
 
+> Written as a task during my internship. It was never used in production, and the repository contains no customer data.
+
 This Python script efficiently parses a single, potentially large, DELFOR (Delivery Forecast) XML file and splits it into multiple distinct XML files based on the unique **Schedule Number (`SCHEDULE_NO`)** found in the article lines.
 
 Unlike manual string manipulation, this script uses the standard `xml.etree.ElementTree` library for reliable and structured XML processing.
@@ -30,7 +32,7 @@ Unlike manual string manipulation, this script uses the standard `xml.etree.Elem
 2.  Ensure your input file (`delforoutput.xml`) is correctly referenced in the `input_file` variable's path:
 
     ```python
-    input_file = "/Documents/delforoutput.xml"
+    input_file = "Documents/delforoutput.xml"
     ```
 
     *(Note: This path is relative to where you execute the script.)*
